@@ -1,0 +1,23 @@
+{
+  "name": "aqaadvanced-hillel",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/OlhaDerkach/AQAadvanced-Hillel#readme",
+  "bugs": {
+    "url": "https://github.com/OlhaDerkach/AQAadvanced-Hillel/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OlhaDerkach/AQAadvanced-Hillel.git"
+  },
+  "license": "ISC",
+  "author": "OlhaD",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chalk": "^6.0.0"
+  }
+}
